@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Vyshnavi Gumpena</title>
+<style>
+  :root{
+    --navy:#0f1730;
+    --navy-2:#141d3d;
+    --purple:#8b5cf6;
+    --purple-2:#7c3aed;
+    --purple-light:#a78bfa;
+    --bg-light:#f4f5fa;
+    --card:#ffffff;
+    --text-dark:#1e1e2d;
+    --text-muted:#5b5f73;
+    --border:#e5e6ef;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:var(--bg-light);
+    color:var(--text-dark);
+  }
+  a{text-decoration:none;color:inherit;}
+
+  header{ background:var(--navy); position:sticky; top:0; z-index:100; }
+  .nav-wrap{
+    max-width:1300px; margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 40px;
+  }
+  .logo{ color:#fff; font-size:1.3rem; font-weight:700; }
+  nav ul{ list-style:none; display:flex; gap:34px; }
+  nav a{
+    color:#cfd3e6; font-size:.95rem; font-weight:500;
+    padding-bottom:6px; border-bottom:2px solid transparent; transition:.2s;
+  }
+  nav a:hover, nav a.active{ color:var(--purple-light); border-bottom:2px solid var(--purple-light); }
+
+  .page{ max-width:1000px; margin:0 auto; padding:60px 40px; }
+  .section-title{
+    display:flex; align-items:center; gap:12px;
+    font-size:1.6rem; font-weight:700; margin-bottom:26px;
+  }
+  .section-title .icon{ color:var(--purple); }
+
+  .contact-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:30px;
+  }
+  .card{
+    background:var(--card); border:1px solid var(--border);
+    border-radius:var(--radius); padding:34px;
+  }
+  .info-row{
+    display:flex; align-items:center; gap:14px;
+    margin-bottom:20px; font-size:.98rem;
+  }
+  .info-row .icon{
+    width:42px; height:42px; border-radius:10px;
+    background:#f1ecfe; color:var(--purple-2);
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0; font-size:1.1rem;
+  }
+  .info-row a{ color:var(--purple-2); font-weight:600; }
+  .social-row{ display:flex; gap:14px; margin-top:10px; }
+  .social-row a{
+    padding:12px 22px; border-radius:8px; font-weight:600; font-size:.9rem;
+    border:1.5px solid var(--border); color:var(--text-dark); transition:.2s;
+  }
+  .social-row a:hover{ border-color:var(--purple); color:var(--purple-2); }
+
+  form label{ display:block; font-size:.88rem; font-weight:600; margin-bottom:6px; color:var(--text-dark); }
+  form input, form textarea{
+    width:100%; padding:12px 14px; border:1px solid var(--border);
+    border-radius:8px; margin-bottom:18px; font-family:inherit; font-size:.9rem;
+    background:#fafafe;
+  }
+  form textarea{ resize:vertical; min-height:110px; }
+  form input:focus, form textarea:focus{ outline:2px solid var(--purple-light); }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:13px 26px; border-radius:8px; font-weight:600; font-size:.95rem;
+    cursor:pointer; border:none; color:#fff;
+    background:linear-gradient(135deg, var(--purple-2), var(--purple));
+    transition:.2s; width:100%; justify-content:center;
+  }
+  .btn:hover{ filter:brightness(1.1); transform:translateY(-2px); }
+  .form-note{ font-size:.82rem; color:var(--text-muted); margin-top:10px; text-align:center; }
+
+  footer{
+    text-align:center; padding:26px; color:var(--text-muted);
+    font-size:.88rem; border-top:1px solid var(--border);
+  }
+
+  @media(max-width:800px){
+    .contact-grid{ grid-template-columns:1fr; }
+    nav ul{ display:none; }
+    .page{ padding:40px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a href="portfolio.html" class="logo">Vyshnavi G.</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html">About</a></li>
+        <li><a href="index.html">Skills</a></li>
+        <li><a href="index.html">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page">
+  <div class="section-title"><span class="icon">✉</span> Contact</div>
+
+  <div class="contact-grid">
+    <div class="card">
+      <div class="info-row">
+        <div class="icon">✉</div>
+        <div>Email<br><a href="mailto:vyshnavigumpena@gmail.com">vyshnavigumpena@gmail.com</a></div>
+      </div>
+      <div class="info-row">
+        <div class="icon">📞</div>
+        <div>Phone<br>+91 8106772451</div>
+      </div>
+      <div class="info-row">
+        <div class="icon">📍</div>
+        <div>Location<br>Hyderabad, India</div>
+      </div>
+      <div class="social-row">
+        <a href="http://www.linkedin.com/in/vyshnavigumpena13" target="_blank">LinkedIn</a>
+        <a href="https://github.com/vyshnaviGumpena" target="_blank">GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p class="form-note">This opens your email app with the message pre-filled — no data is stored or sent from this page.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Vyshnavi Gumpena. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+    const subject = encodeURIComponent('Portfolio Contact from ' + name);
+    const body = encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+    window.location.href = `mailto:vyshnavigumpena@gmail.com?subject=${subject}&body=${body}`;
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | Vyshnavi Gumpena</title>
+<style>
+  :root{
+    --navy:#0f1730;
+    --navy-2:#141d3d;
+    --purple:#8b5cf6;
+    --purple-2:#7c3aed;
+    --purple-light:#a78bfa;
+    --bg-light:#f4f5fa;
+    --card:#ffffff;
+    --text-dark:#1e1e2d;
+    --text-muted:#5b5f73;
+    --border:#e5e6ef;
+    --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:var(--bg-light);
+    color:var(--text-dark);
+  }
+  a{text-decoration:none;color:inherit;}
+
+  header{ background:var(--navy); position:sticky; top:0; z-index:100; }
+  .nav-wrap{
+    max-width:1300px; margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 40px;
+  }
+  .logo{ color:#fff; font-size:1.3rem; font-weight:700; }
+  nav ul{ list-style:none; display:flex; gap:34px; }
+  nav a{
+    color:#cfd3e6; font-size:.95rem; font-weight:500;
+    padding-bottom:6px; border-bottom:2px solid transparent; transition:.2s;
+  }
+  nav a:hover, nav a.active{ color:var(--purple-light); border-bottom:2px solid var(--purple-light); }
+
+  .page{ max-width:1000px; margin:0 auto; padding:60px 40px; }
+  .section-title{
+    display:flex; align-items:center; gap:12px;
+    font-size:1.6rem; font-weight:700; margin-bottom:26px;
+  }
+  .section-title .icon{ color:var(--purple); }
+
+  .resume-card{
+    background:var(--card); border:1px solid var(--border);
+    border-radius:var(--radius); padding:40px;
+  }
+  .top-row{
+    display:flex; justify-content:space-between; align-items:center;
+    flex-wrap:wrap; gap:16px; margin-bottom:30px;
+  }
+  .top-row h2{ font-size:1.4rem; }
+  .top-row p{ color:var(--text-muted); font-size:.95rem; margin-top:4px; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:13px 26px; border-radius:8px; font-weight:600; font-size:.95rem;
+    cursor:pointer; border:none; color:#fff;
+    background:linear-gradient(135deg, var(--purple-2), var(--purple));
+    transition:.2s;
+  }
+  .btn:hover{ filter:brightness(1.1); transform:translateY(-2px); }
+
+  h3.block-title{
+    font-size:1.05rem; color:var(--purple-2);
+    margin:28px 0 12px; text-transform:uppercase; letter-spacing:.5px;
+  }
+  h3.block-title:first-of-type{ margin-top:0; }
+  .resume-card p, .resume-card li{ color:var(--text-muted); line-height:1.7; font-size:.95rem; }
+  .resume-card ul{ padding-left:20px; margin-top:6px; }
+  .job-block{ margin-bottom:18px; }
+  .job-block .job-head{
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px;
+    color:var(--text-dark); font-weight:700; font-size:.98rem;
+  }
+  .job-block .job-sub{ color:var(--purple-2); font-size:.88rem; font-weight:600; margin-bottom:4px; }
+  .tag-row{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .tag{
+    background:#f1ecfe; color:var(--purple-2); font-size:.78rem; font-weight:600;
+    padding:5px 12px; border-radius:6px;
+  }
+  .pdf-embed{
+    margin-top:30px; width:100%; height:700px; border:1px solid var(--border);
+    border-radius:10px;
+  }
+
+  footer{
+    text-align:center; padding:26px; color:var(--text-muted);
+    font-size:.88rem; border-top:1px solid var(--border);
+  }
+
+  @media(max-width:700px){
+    nav ul{ display:none; }
+    .page{ padding:40px 20px; }
+    .resume-card{ padding:24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a href="portfolio.html" class="logo">Vyshnavi G.</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html">About</a></li>
+        <li><a href="index.html">Skills</a></li>
+        <li><a href="index.html">Projects</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page">
+  <div class="section-title"><span class="icon">📄</span> Resume</div>
+
+  <div class="resume-card">
+    <div class="top-row">
+      <div>
+        <h2>Vyshnavi Gumpena</h2>
+        <p>+91 8106772451 &nbsp;•&nbsp; vyshnavigumpena@gmail.com</p>
+      </div>
+      <a href="Vyshnavi_Gumpena_Resume.pdf" download>
+        <button class="btn">⬇ Download PDF</button>
+      </a>
+    </div>
+
+    <h3 class="block-title">Professional Summary</h3>
+    <p>Motivated Computer Science Engineering student with a strong academic record and hands-on experience in Python, Flask, HTML, CSS, and MySQL. Developed academic projects involving AI-assisted learning, natural language processing, web development, and user-friendly interfaces. Familiar with Git, GitHub, and software development fundamentals. Currently strengthening Python Full Stack Development skills and seeking an entry-level Software Engineer, Python Developer, or Web Developer role.</p>
+
+    <h3 class="block-title">Technical Skills</h3>
+    <ul>
+      <li><strong>Programming Languages:</strong> Python</li>
+      <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript, Bootstrap, Flask</li>
+      <li><strong>Databases:</strong> MySQL, MongoDB</li>
+      <li><strong>Developer Tools:</strong> Visual Studio Code, Git, GitHub</li>
+      <li><strong>Core Concepts:</strong> Object-Oriented Programming, Database Fundamentals, Web Development, Software Development Fundamentals</li>
+      <li><strong>Soft Skills:</strong> Problem Solving, Communication, Teamwork, Adaptability, Time Management</li>
+    </ul>
+
+    <h3 class="block-title">Projects</h3>
+
+    <div class="job-block">
+      <div class="job-head">AI-Powered Mentorship Platform (Skill Gap Analysis)</div>
+      <ul>
+        <li>Developed an AI-powered platform to analyze a user's existing skills and identify skill gaps.</li>
+        <li>Built a machine learning–based recommendation system for personalized mentor matching.</li>
+        <li>Designed adaptive learning paths based on career goals and assessment results.</li>
+        <li>Built a user-friendly web interface using Flask, HTML, CSS, and JavaScript.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">NLP</span>
+      </div>
+    </div>
+
+    <div class="job-block">
+      <div class="job-head">E-Commerce Website</div>
+      <ul>
+        <li>Developed a multi-page e-commerce website with product listings and structured navigation.</li>
+        <li>Created separate webpages for products and other sections using semantic HTML.</li>
+        <li>Organized webpage content for a clear and simple browsing experience.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">HTML5</span><span class="tag">CSS3</span>
+      </div>
+    </div>
+
+    <div class="job-block">
+      <div class="job-head">Text-to-Speech Converter</div>
+      <ul>
+        <li>Developed a Text-to-Speech application that converts written text into clear, natural-sounding speech.</li>
+        <li>Implemented text-to-audio conversion using Python libraries such as gTTS and pyttsx3.</li>
+        <li>Designed a simple, user-friendly interface for entering text and generating speech output.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">gTTS</span>
+      </div>
+    </div>
+
+    <h3 class="block-title">Education</h3>
+    <div class="job-block">
+      <div class="job-head">Bachelor of Technology in Computer Science and Engineering <span>2022–2026</span></div>
+      <div class="job-sub">Bapatla Women's Engineering College — CGPA: 9.0/10</div>
+      <p>Affiliated with Acharya Nagarjuna University</p>
+    </div>
+
+    <h3 class="block-title">Certifications</h3>
+    <ul>
+      <li>Internet of Things – NPTEL</li>
+      <li>Computer Vision and Image Processing – Coursera</li>
+      <li>AWS Powered DevOps – Coursera</li>
+      <li>Quantum Computing – Coursera</li>
+    </ul>
+
+    <h3 class="block-title">Additional Information</h3>
+    <ul>
+      <li>Currently learning Python Full Stack Development.</li>
+      <li>Interested in Software Development, Python Development, Web Development, and Artificial Intelligence.</li>
+      <li>Strong willingness to learn new technologies and contribute effectively in a collaborative team environment.</li>
+    </ul>
+
+    <embed class="pdf-embed" src="Vyshnavi_Gumpena_Resume.pdf" type="application/pdf">
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Vyshnavi Gumpena. All rights reserved.
+</footer>
+
+</body>
+</html>
